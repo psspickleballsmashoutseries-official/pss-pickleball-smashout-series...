@@ -1,57 +1,125 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b09">
 <title>PSS | Pickleball Smash Out Series</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root{--bg:#080b09;--panel:#111713;--panel2:#161f19;--line:#29352d;--green:#b7ff35;--muted:#9aa69d;--white:#f5f8f4;--red:#ff6b6b}
+:root{
+ --bg:#080b09;
+ --panel:#111713;
+ --line:#29352d;
+ --green:#b7ff35;
+ --muted:#9aa69d;
+ --white:#f5f8f4;
+}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d3020 0,transparent 42%),var(--bg);color:var(--white);font-family:"DM Sans",sans-serif}
+body{
+ margin:0;
+ background:radial-gradient(ellipse at 80% -10%,#1d3020 0,transparent 42%),var(--bg);
+ color:var(--white);
+ font-family:"DM Sans",sans-serif;
+}
 button,input{font:inherit}
 button{cursor:pointer}
 .shell{max-width:1180px;margin:auto;padding:22px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:8px 0 20px}
-.brand{display:flex;align-items:center;gap:13px}
-.brand img{width:52px;height:52px;object-fit:contain}
-.brand-mark{width:48px;height:48px;border:2px solid var(--green);border-radius:14px;display:grid;place-items:center;color:var(--green);font:900 22px "Barlow Condensed"}
+.top{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:16px;border-bottom:1px solid var(--line);padding:8px 0 20px
+}
+.brand{display:flex;align-items:center;gap:15px}
+.brand img{
+ width:100px;height:100px;object-fit:contain;flex-shrink:0;
+}
+.brand-mark{
+ width:90px;height:90px;border:2px solid var(--green);
+ border-radius:18px;display:grid;place-items:center;
+ color:var(--green);font:900 32px "Barlow Condensed";flex-shrink:0
+}
 .brand h1{font:900 28px "Barlow Condensed";letter-spacing:1.5px;margin:0}
 .brand small{color:var(--muted);font-size:10px;letter-spacing:2px}
 .top-actions{display:flex;gap:9px;align-items:center}
-.pill{border:1px solid var(--line);padding:9px 13px;border-radius:999px;color:var(--muted);font-size:12px}
-.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:800;background:var(--green);color:#10150d}
+.pill{
+ border:1px solid var(--line);padding:9px 13px;
+ border-radius:999px;color:var(--muted);font-size:12px
+}
+.btn{
+ border:0;border-radius:10px;padding:11px 15px;
+ font-weight:800;background:var(--green);color:#10150d
+}
 .btn.secondary{background:#202b23;color:var(--white);border:1px solid var(--line)}
 .btn.danger{background:#3b2020;color:#ffb2b2}
-.hero{padding:34px 0 24px;display:flex;justify-content:space-between;align-items:end;gap:20px}
-.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
-.hero h2{font:900 clamp(38px,7vw,68px)/.95 "Barlow Condensed";margin:8px 0}
+.hero{
+ padding:34px 0 24px;display:flex;
+ justify-content:space-between;align-items:end;gap:20px
+}
+.eyebrow{
+ color:var(--green);font-size:11px;font-weight:800;
+ letter-spacing:2.5px;text-transform:uppercase
+}
+.hero h2{
+ font:900 clamp(38px,7vw,68px)/.95 "Barlow Condensed";margin:8px 0
+}
 .hero p{color:var(--muted);margin:10px 0 0;max-width:580px}
-.status{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:1px}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 24px}
-.stat,.card{background:linear-gradient(145deg,#151e18,#0f1511);border:1px solid var(--line);border-radius:16px}
+.status{
+ display:inline-flex;align-items:center;gap:8px;
+ color:var(--green);font-size:11px;font-weight:800;letter-spacing:1px
+}
+.dot{
+ width:7px;height:7px;border-radius:50%;
+ background:var(--green);box-shadow:0 0 12px var(--green)
+}
+.stats{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:12px;margin:8px 0 24px
+}
+.stat,.card{
+ background:linear-gradient(145deg,#151e18,#0f1511);
+ border:1px solid var(--line);border-radius:16px
+}
 .stat{padding:17px}
-.stat label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px}
-.stat strong{display:block;font:800 34px "Barlow Condensed";margin-top:5px}
-.tabs{display:flex;gap:6px;overflow:auto;border-bottom:1px solid var(--line);margin-bottom:20px}
-.tab{white-space:nowrap;border:0;background:transparent;color:var(--muted);padding:13px 16px;font-weight:800;border-bottom:2px solid transparent}
+.stat label{
+ display:block;color:var(--muted);font-size:11px;
+ text-transform:uppercase;letter-spacing:1px
+}
+.stat strong{
+ display:block;font:800 34px "Barlow Condensed";margin-top:5px
+}
+.tabs{
+ display:flex;gap:6px;overflow:auto;
+ border-bottom:1px solid var(--line);margin-bottom:20px
+}
+.tab{
+ white-space:nowrap;border:0;background:transparent;
+ color:var(--muted);padding:13px 16px;
+ font-weight:800;border-bottom:2px solid transparent
+}
 .tab.active{color:var(--green);border-color:var(--green)}
-.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 13px}
+.section-head{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:12px;margin:22px 0 13px
+}
 .section-head h3{font:800 25px "Barlow Condensed";margin:0;letter-spacing:.5px}
 .muted{color:var(--muted)}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .card{padding:17px;margin-bottom:14px}
 .group-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .group-title h4{margin:0;font:800 22px "Barlow Condensed"}
-.tag{font-size:10px;color:var(--green);border:1px solid #49612d;padding:5px 8px;border-radius:99px;font-weight:800;letter-spacing:1px}
-.match{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #253027}
-.match:first-of-type{border-top:0}
+.tag{
+ font-size:10px;color:var(--green);border:1px solid #49612d;
+ padding:5px 8px;border-radius:99px;font-weight:800;letter-spacing:1px
+}
+.match{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:10px;padding:12px 0;border-top:1px solid #253027
+}
 .teams{min-width:0;flex:1}
 .teamline{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:3px 0}
 .seed{color:var(--muted);font-size:10px;width:22px}
@@ -60,29 +128,40 @@ button{cursor:pointer}
 .tiny{padding:7px 9px;font-size:11px;border-radius:8px}
 .table-wrap{overflow:auto}
 .standings{width:100%;border-collapse:collapse;font-size:12px}
-.standings th{text-align:left;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:10px;border-bottom:1px solid var(--line)}
+.standings th{
+ text-align:left;color:var(--muted);font-size:10px;
+ letter-spacing:1px;text-transform:uppercase;padding:10px;
+ border-bottom:1px solid var(--line)
+}
 .standings td{padding:12px 10px;border-bottom:1px solid #202a22}
 .rank{color:var(--green);font-weight:900}
 .qualify{color:var(--green)}
 .bracket{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px;font-size:13px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.field label{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}
-.field input{width:100%;background:#080d09;color:white;border:1px solid var(--line);padding:11px;border-radius:9px}
 .team-edit{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.notice{background:#172218;border:1px solid #3b542b;color:#d8f8bd;padding:12px;border-radius:10px;font-size:12px;line-height:1.5}
+.field label{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}
+.field input{
+ width:100%;background:#080d09;color:white;
+ border:1px solid var(--line);padding:11px;border-radius:9px
+}
+.notice{
+ background:#172218;border:1px solid #3b542b;color:#d8f8bd;
+ padding:12px;border-radius:10px;font-size:12px;line-height:1.5
+}
 .footer{padding:26px 0;color:#657168;text-align:center;font-size:10px;letter-spacing:2px}
 .hidden{display:none!important}
 @media(max-width:700px){
-.shell{padding:14px}
-.hero{display:block}
-.hero .btn{margin-top:16px}
-.stats{grid-template-columns:repeat(2,1fr)}
-.grid2,.bracket{grid-template-columns:1fr}
-.top{align-items:flex-start}
-.top-actions{flex-direction:column;align-items:flex-end}
-.brand h1{font-size:23px}
-.team-edit,.form-grid{grid-template-columns:1fr}
+ .shell{padding:14px}
+ .hero{display:block}
+ .hero .btn{margin-top:16px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .grid2,.bracket{grid-template-columns:1fr}
+ .top{align-items:flex-start}
+ .top-actions{flex-direction:column;align-items:flex-end}
+ .brand h1{font-size:21px}
+ .brand img{width:76px;height:76px}
+ .brand-mark{width:70px;height:70px;font-size:26px}
+ .brand small{font-size:8px;letter-spacing:1px}
+ .team-edit{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -92,7 +171,8 @@ button{cursor:pointer}
 
 <header class="top">
  <div class="brand">
-  <img id="logo" src="pss-logo.png" alt="PSS logo" onerror="this.style.display='none';document.getElementById('brandFallback').style.display='grid'">
+  <img id="logo" src="pss-logo.png" alt="PSS logo"
+   onerror="this.style.display='none';document.getElementById('brandFallback').style.display='grid'">
   <div id="brandFallback" class="brand-mark" style="display:none">PSS</div>
   <div>
    <h1>PICKLEBALL SMASH OUT</h1>
@@ -111,14 +191,16 @@ button{cursor:pointer}
   <div class="eyebrow">Tournament control centre</div>
   <h2>OWN THE COURT.<br><span style="color:var(--green)">CHASE THE TITLE.</span></h2>
   <p>Fixtures, live scores, group standings and knockout action — all in one place.</p>
-  <div class="status" style="margin-top:16px"><span class="dot"></span> 8 TEAMS · 2 GROUPS · 16 MATCHES</div>
+  <div class="status" style="margin-top:16px">
+   <span class="dot"></span> 8 TEAMS · 2 GROUPS · 15 MATCHES
+  </div>
  </div>
  <button class="btn" onclick="switchTab('fixtures')">View fixtures ↗</button>
 </section>
 
 <section class="stats">
  <div class="stat"><label>Teams</label><strong>08</strong></div>
- <div class="stat"><label>Matches</label><strong id="statMatches">16</strong></div>
+ <div class="stat"><label>Matches</label><strong id="statMatches">15</strong></div>
  <div class="stat"><label>Completed</label><strong id="statDone">00</strong></div>
  <div class="stat"><label>Groups</label><strong>02</strong></div>
 </section>
@@ -141,7 +223,7 @@ button{cursor:pointer}
    <h3>ORGANIZER ACCESS</h3>
    <button class="btn secondary tiny" onclick="hideLogin()">Close</button>
   </div>
-  <p class="muted" style="font-size:12px">Sign in with the organizer account enabled in Firebase Authentication.</p>
+  <p class="muted" style="font-size:12px">Sign in with your organizer account enabled in Firebase Authentication.</p>
   <div class="field"><label>Email</label><input id="email" type="email" autocomplete="username"></div>
   <div class="field" style="margin-top:10px"><label>Password</label><input id="password" type="password" autocomplete="current-password"></div>
   <button class="btn" style="width:100%;margin-top:14px" onclick="login()">Sign in</button>
@@ -154,26 +236,26 @@ button{cursor:pointer}
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 
 <script>
-// YOUR FIREBASE PROJECT CONFIGURATION
+// FIREBASE CONFIGURATION
 const firebaseConfig = {
-  apiKey: "AIzaSyBY69YEsGGwNky-ZiSvFCY_FMI60a_Cqdk",
-  authDomain: "pss-pickleball-smashout-series.firebaseapp.com",
-  projectId: "pss-pickleball-smashout-series",
-  storageBucket: "pss-pickleball-smashout-series.firebasestorage.app",
-  messagingSenderId: "356365138348",
-  appId: "1:356365138348:web:728b3021f45237a54b6209",
-  measurementId: "G-QB8N3V3FW0"
+ apiKey: "AIzaSyBY69YEsGGwNky-ZiSvFCY_FMI60a_Cqdk",
+ authDomain: "pss-pickleball-smashout-series.firebaseapp.com",
+ projectId: "pss-pickleball-smashout-series",
+ storageBucket: "pss-pickleball-smashout-series.firebasestorage.app",
+ messagingSenderId: "356365138348",
+ appId: "1:356365138348:web:728b3021f45237a54b6209",
+ measurementId: "G-QB8N3V3FW0"
 };
 
-const DOC_PATH = ["tournaments", "current"];
+const DOC_PATH=["tournaments","current"];
 
-const DEFAULT_TEAMS = {
- A: ["Team A1","Team A2","Team A3","Team A4"],
- B: ["Team B1","Team B2","Team B3","Team B4"]
+const DEFAULT_TEAMS={
+ A:["Team A1","Team A2","Team A3","Team A4"],
+ B:["Team B1","Team B2","Team B3","Team B4"]
 };
 
-let app=null, auth=null, db=null, user=null, unsubscribe=null;
-let state = makeDefault();
+let app=null,auth=null,db=null,user=null,unsubscribe=null;
+let state=makeDefault();
 
 function makeDefault(){
  const teams=JSON.parse(JSON.stringify(DEFAULT_TEAMS));
@@ -202,7 +284,6 @@ function makeDefault(){
   knockout:[
    {id:"SF1",name:"Semifinal 1",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
    {id:"SF2",name:"Semifinal 2",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
-   {id:"THIRD",name:"Third-place match",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
    {id:"FINAL",name:"Grand Final",team1:null,team2:null,score1:null,score2:null,status:"Pending"}
   ],
   updatedAt:null
@@ -211,11 +292,7 @@ function makeDefault(){
 
 function esc(s){
  return String(s??"").replace(/[&<>"']/g,c=>({
-  "&":"&amp;",
-  "<":"&lt;",
-  ">":"&gt;",
-  '"':"&quot;",
-  "'":"&#39;"
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
  }[c]));
 }
 
@@ -283,21 +360,33 @@ function refreshKnockout(){
  const a=standings("A");
  const b=standings("B");
  const done=state.matches.every(completed);
+ const [s1,s2,final]=state.knockout;
 
  if(done){
-  state.knockout[0].team1=a[0].team;
-  state.knockout[0].team2=b[1].team;
-  state.knockout[1].team1=b[0].team;
-  state.knockout[1].team2=a[1].team;
+  s1.team1=a[0].team;
+  s1.team2=b[1].team;
+  s2.team1=b[0].team;
+  s2.team2=a[1].team;
+ }else{
+  s1.team1=null;
+  s1.team2=null;
+  s2.team1=null;
+  s2.team2=null;
+  s1.score1=null;s1.score2=null;s1.status="Pending";
+  s2.score1=null;s2.score2=null;s2.status="Pending";
+  final.team1=null;final.team2=null;
+  final.score1=null;final.score2=null;final.status="Pending";
  }
 
- const [s1,s2,third,final]=state.knockout;
-
  if(winner(s1)&&winner(s2)){
-  third.team1=loser(s1);
-  third.team2=loser(s2);
   final.team1=winner(s1);
   final.team2=winner(s2);
+ }else{
+  final.team1=null;
+  final.team2=null;
+  final.score1=null;
+  final.score2=null;
+  final.status="Pending";
  }
 }
 
@@ -308,7 +397,7 @@ function render(){
   String(state.matches.filter(completed).length+
   state.knockout.filter(completed).length).padStart(2,"0");
 
- document.getElementById("statMatches").textContent="16";
+ document.getElementById("statMatches").textContent="15";
 
  const active=document.querySelector(".tab.active")?.dataset.tab||"overview";
  const c=document.getElementById("content");
@@ -446,11 +535,11 @@ function knockoutHTML(){
    </div>
   `).join("")}
  </div>
- ${winner(state.knockout[3])?`
+ ${winner(state.knockout[2])?`
   <div class="card" style="text-align:center;padding:28px">
-   <div class="eyebrow">TOURNAMENT CHAMPIONS</div>
-   <div style="font:900 42px 'Barlow Condensed';color:var(--green);margin:8px">🏆 ${esc(winner(state.knockout[3]))}</div>
-   <div class="muted">Runner-up: ${esc(loser(state.knockout[3]))}</div>
+   <div class="eyebrow">TOURNAMENT CHAMPION</div>
+   <div style="font:900 42px 'Barlow Condensed';color:var(--green);margin:8px">🏆 ${esc(winner(state.knockout[2]))}</div>
+   <div class="muted">Runner-up: ${esc(loser(state.knockout[2]))}</div>
   </div>
  `:""}`;
 }
@@ -491,6 +580,7 @@ function organizerHTML(){
   <p class="muted" style="font-size:12px">Open Fixtures or Finals and use the Score button beside a match. Scores can be edited later.</p>
   <p class="muted" style="font-size:12px">Recommended match format: first to 11, win by 2. This site records the scores you enter.</p>
   <button class="btn secondary" onclick="switchTab('fixtures')">Go to fixtures</button>
+  <button class="btn secondary" onclick="switchTab('knockout')">Go to finals</button>
  </div>
  <div class="card">
   <button class="btn danger" onclick="resetTournament()">Reset tournament scores</button>
@@ -522,7 +612,7 @@ async function login(){
  const errorBox=document.getElementById("loginError");
 
  if(!auth){
-  errorBox.textContent="Firebase is not connected. Please check the Firebase configuration.";
+  errorBox.textContent="Firebase is not connected. Check the Firebase configuration.";
   return;
  }
 
