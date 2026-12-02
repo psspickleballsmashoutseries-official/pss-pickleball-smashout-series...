@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -8,136 +9,685 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 :root{--bg:#080b09;--panel:#111713;--panel2:#161f19;--line:#29352d;--green:#b7ff35;--muted:#9aa69d;--white:#f5f8f4;--red:#ff6b6b}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d3020 0,transparent 42%),var(--bg);color:var(--white);font-family:"DM Sans",sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:8px 0 20px}.brand{display:flex;align-items:center;gap:13px}.brand img{width:52px;height:52px;object-fit:contain}.brand-mark{width:48px;height:48px;border:2px solid var(--green);border-radius:14px;display:grid;place-items:center;color:var(--green);font:900 22px "Barlow Condensed"}.brand h1{font:900 28px "Barlow Condensed";letter-spacing:1.5px;margin:0}.brand small{color:var(--muted);font-size:10px;letter-spacing:2px}.top-actions{display:flex;gap:9px;align-items:center}.pill{border:1px solid var(--line);padding:9px 13px;border-radius:999px;color:var(--muted);font-size:12px}.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:800;background:var(--green);color:#10150d}.btn.secondary{background:#202b23;color:var(--white);border:1px solid var(--line)}.btn.danger{background:#3b2020;color:#ffb2b2}.hero{padding:34px 0 24px;display:flex;justify-content:space-between;align-items:end;gap:20px}.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}.hero h2{font:900 clamp(38px,7vw,68px)/.95 "Barlow Condensed";margin:8px 0}.hero p{color:var(--muted);margin:10px 0 0;max-width:580px}.status{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:1px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 24px}.stat,.card{background:linear-gradient(145deg,#151e18,#0f1511);border:1px solid var(--line);border-radius:16px}.stat{padding:17px}.stat label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px}.stat strong{display:block;font:800 34px "Barlow Condensed";margin-top:5px}.tabs{display:flex;gap:6px;overflow:auto;border-bottom:1px solid var(--line);margin-bottom:20px}.tab{white-space:nowrap;border:0;background:transparent;color:var(--muted);padding:13px 16px;font-weight:800;border-bottom:2px solid transparent}.tab.active{color:var(--green);border-color:var(--green)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 13px}.section-head h3{font:800 25px "Barlow Condensed";margin:0;letter-spacing:.5px}.muted{color:var(--muted)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{padding:17px;margin-bottom:14px}.group-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.group-title h4{margin:0;font:800 22px "Barlow Condensed"}.tag{font-size:10px;color:var(--green);border:1px solid #49612d;padding:5px 8px;border-radius:99px;font-weight:800;letter-spacing:1px}.match{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #253027}.match:first-of-type{border-top:0}.teams{min-width:0;flex:1}.teamline{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:3px 0}.seed{color:var(--muted);font-size:10px;width:22px}.score{font:800 19px "Barlow Condensed";white-space:nowrap}.match-meta{font-size:10px;color:var(--muted);margin-top:4px}.tiny{padding:7px 9px;font-size:11px;border-radius:8px}.table-wrap{overflow:auto}.standings{width:100%;border-collapse:collapse;font-size:12px}.standings th{text-align:left;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:10px;border-bottom:1px solid var(--line)}.standings td{padding:12px 10px;border-bottom:1px solid #202a22}.rank{color:var(--green);font-weight:900}.qualify{color:var(--green)}.bracket{display:grid;grid-template-columns:1fr 1fr;gap:14px}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px;font-size:13px}.admin-panel{display:none}.admin-panel.show{display:block}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field label{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}.field input{width:100%;background:#080d09;color:white;border:1px solid var(--line);padding:11px;border-radius:9px}.team-edit{display:grid;grid-template-columns:1fr 1fr;gap:9px}.notice{background:#172218;border:1px solid #3b542b;color:#d8f8bd;padding:12px;border-radius:10px;font-size:12px;line-height:1.5}.footer{padding:26px 0;color:#657168;text-align:center;font-size:10px;letter-spacing:2px}.hidden{display:none!important}@media(max-width:700px){.shell{padding:14px}.hero{display:block}.hero .btn{margin-top:16px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.bracket{grid-template-columns:1fr}.top{align-items:flex-start}.top-actions{flex-direction:column;align-items:flex-end}.brand h1{font-size:23px}.team-edit,.form-grid{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d3020 0,transparent 42%),var(--bg);color:var(--white);font-family:"DM Sans",sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+.shell{max-width:1180px;margin:auto;padding:22px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:8px 0 20px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand-mark{width:48px;height:48px;border:2px solid var(--green);border-radius:14px;display:grid;place-items:center;color:var(--green);font:900 22px "Barlow Condensed"}
+.brand h1{font:900 28px "Barlow Condensed";letter-spacing:1.5px;margin:0}
+.brand small{color:var(--muted);font-size:10px;letter-spacing:2px}
+.top-actions{display:flex;gap:9px;align-items:center}
+.pill{border:1px solid var(--line);padding:9px 13px;border-radius:999px;color:var(--muted);font-size:12px}
+.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:800;background:var(--green);color:#10150d}
+.btn.secondary{background:#202b23;color:var(--white);border:1px solid var(--line)}
+.btn.danger{background:#3b2020;color:#ffb2b2}
+.hero{padding:34px 0 24px;display:flex;justify-content:space-between;align-items:end;gap:20px}
+.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+.hero h2{font:900 clamp(38px,7vw,68px)/.95 "Barlow Condensed";margin:8px 0}
+.hero p{color:var(--muted);margin:10px 0 0;max-width:580px}
+.status{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:1px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 24px}
+.stat,.card{background:linear-gradient(145deg,#151e18,#0f1511);border:1px solid var(--line);border-radius:16px}
+.stat{padding:17px}
+.stat label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.stat strong{display:block;font:800 34px "Barlow Condensed";margin-top:5px}
+.tabs{display:flex;gap:6px;overflow:auto;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tab{white-space:nowrap;border:0;background:transparent;color:var(--muted);padding:13px 16px;font-weight:800;border-bottom:2px solid transparent}
+.tab.active{color:var(--green);border-color:var(--green)}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 13px}
+.section-head h3{font:800 25px "Barlow Condensed";margin:0;letter-spacing:.5px}
+.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{padding:17px;margin-bottom:14px}
+.group-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.group-title h4{margin:0;font:800 22px "Barlow Condensed"}
+.tag{font-size:10px;color:var(--green);border:1px solid #49612d;padding:5px 8px;border-radius:99px;font-weight:800;letter-spacing:1px}
+.match{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #253027}
+.match:first-of-type{border-top:0}
+.teams{min-width:0;flex:1}
+.teamline{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:3px 0}
+.seed{color:var(--muted);font-size:10px;width:22px}
+.score{font:800 19px "Barlow Condensed";white-space:nowrap}
+.match-meta{font-size:10px;color:var(--muted);margin-top:4px}
+.tiny{padding:7px 9px;font-size:11px;border-radius:8px}
+.table-wrap{overflow:auto}
+.standings{width:100%;border-collapse:collapse;font-size:12px}
+.standings th{text-align:left;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:10px;border-bottom:1px solid var(--line)}
+.standings td{padding:12px 10px;border-bottom:1px solid #202a22}
+.rank{color:var(--green);font-weight:900}
+.qualify{color:var(--green)}
+.bracket{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px;font-size:13px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field label{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}
+.field input{width:100%;background:#080d09;color:white;border:1px solid var(--line);padding:11px;border-radius:9px}
+.team-edit{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.notice{background:#172218;border:1px solid #3b542b;color:#d8f8bd;padding:12px;border-radius:10px;font-size:12px;line-height:1.5}
+.footer{padding:26px 0;color:#657168;text-align:center;font-size:10px;letter-spacing:2px}
+.hidden{display:none!important}
+@media(max-width:700px){
+.shell{padding:14px}
+.hero{display:block}
+.hero .btn{margin-top:16px}
+.stats{grid-template-columns:repeat(2,1fr)}
+.grid2,.bracket{grid-template-columns:1fr}
+.top{align-items:flex-start}
+.top-actions{flex-direction:column;align-items:flex-end}
+.brand h1{font-size:23px}
+.team-edit,.form-grid{grid-template-columns:1fr}
+}
 </style>
 </head>
+
 <body>
 <div class="shell">
+
 <header class="top">
- <div class="brand"><img id="logo" src="pss-logo.png" alt="PSS logo" onerror="this.style.display='none';document.getElementById('brandFallback').style.display='grid'"><div id="brandFallback" class="brand-mark" style="display:none">PSS</div><div><h1>PICKLEBALL SMASH OUT</h1><small>ONE COURT. ONE CHAMPION. THE SMASH STARTS HERE.</small></div></div>
- <div class="top-actions"><span class="pill" id="connection">LOCAL PREVIEW</span><button class="btn secondary" id="loginBtn" onclick="showLogin()">Organizer login</button><button class="btn secondary hidden" id="logoutBtn" onclick="logout()">Log out</button></div>
+ <div class="brand">
+  <img id="logo" src="pss-logo.png" alt="PSS logo" onerror="this.style.display='none';document.getElementById('brandFallback').style.display='grid'">
+  <div id="brandFallback" class="brand-mark" style="display:none">PSS</div>
+  <div>
+   <h1>PICKLEBALL SMASH OUT</h1>
+   <small>ONE COURT. ONE CHAMPION. THE SMASH STARTS HERE.</small>
+  </div>
+ </div>
+ <div class="top-actions">
+  <span class="pill" id="connection">CONNECTING...</span>
+  <button class="btn secondary" id="loginBtn" onclick="showLogin()">Organizer login</button>
+  <button class="btn secondary hidden" id="logoutBtn" onclick="logout()">Log out</button>
+ </div>
 </header>
-<section class="hero"><div><div class="eyebrow">Tournament control centre</div><h2>OWN THE COURT.<br><span style="color:var(--green)">CHASE THE TITLE.</span></h2><p>Fixtures, live scores, group standings and knockout action — all in one place.</p><div class="status" style="margin-top:16px"><span class="dot"></span> 8 TEAMS · 2 GROUPS · 16 MATCHES</div></div><button class="btn" onclick="switchTab('fixtures')">View fixtures ↗</button></section>
-<section class="stats">
- <div class="stat"><label>Teams</label><strong>08</strong></div><div class="stat"><label>Matches</label><strong id="statMatches">16</strong></div><div class="stat"><label>Completed</label><strong id="statDone">00</strong></div><div class="stat"><label>Groups</label><strong>02</strong></div>
+
+<section class="hero">
+ <div>
+  <div class="eyebrow">Tournament control centre</div>
+  <h2>OWN THE COURT.<br><span style="color:var(--green)">CHASE THE TITLE.</span></h2>
+  <p>Fixtures, live scores, group standings and knockout action — all in one place.</p>
+  <div class="status" style="margin-top:16px"><span class="dot"></span> 8 TEAMS · 2 GROUPS · 16 MATCHES</div>
+ </div>
+ <button class="btn" onclick="switchTab('fixtures')">View fixtures ↗</button>
 </section>
-<nav class="tabs"><button class="tab active" data-tab="overview" onclick="switchTab('overview')">Overview</button><button class="tab" data-tab="fixtures" onclick="switchTab('fixtures')">Fixtures</button><button class="tab" data-tab="standings" onclick="switchTab('standings')">Standings</button><button class="tab" data-tab="knockout" onclick="switchTab('knockout')">Finals</button><button class="tab" data-tab="organizer" onclick="switchTab('organizer')">Organizer</button></nav>
+
+<section class="stats">
+ <div class="stat"><label>Teams</label><strong>08</strong></div>
+ <div class="stat"><label>Matches</label><strong id="statMatches">16</strong></div>
+ <div class="stat"><label>Completed</label><strong id="statDone">00</strong></div>
+ <div class="stat"><label>Groups</label><strong>02</strong></div>
+</section>
+
+<nav class="tabs">
+ <button class="tab active" data-tab="overview" onclick="switchTab('overview')">Overview</button>
+ <button class="tab" data-tab="fixtures" onclick="switchTab('fixtures')">Fixtures</button>
+ <button class="tab" data-tab="standings" onclick="switchTab('standings')">Standings</button>
+ <button class="tab" data-tab="knockout" onclick="switchTab('knockout')">Finals</button>
+ <button class="tab" data-tab="organizer" onclick="switchTab('organizer')">Organizer</button>
+</nav>
+
 <main id="content"></main>
 <div class="footer">PSS · PICKLEBALL SMASH OUT SERIES · PLAY HARD. STAY SHARP.</div>
 </div>
 
 <div id="loginModal" class="hidden" style="position:fixed;inset:0;background:#000c;z-index:5;display:none;place-items:center;padding:18px">
- <div class="card" style="width:min(420px,100%);background:#111913"><div class="section-head"><h3>ORGANIZER ACCESS</h3><button class="btn secondary tiny" onclick="hideLogin()">Close</button></div><p class="muted" style="font-size:12px">Sign in with the organizer account enabled in Firebase Authentication.</p><div class="field"><label>Email</label><input id="email" type="email" autocomplete="username"></div><div class="field" style="margin-top:10px"><label>Password</label><input id="password" type="password" autocomplete="current-password"></div><button class="btn" style="width:100%;margin-top:14px" onclick="login()">Sign in</button><p id="loginError" style="color:#ff9999;font-size:12px"></p></div>
+ <div class="card" style="width:min(420px,100%);background:#111913">
+  <div class="section-head">
+   <h3>ORGANIZER ACCESS</h3>
+   <button class="btn secondary tiny" onclick="hideLogin()">Close</button>
+  </div>
+  <p class="muted" style="font-size:12px">Sign in with the organizer account enabled in Firebase Authentication.</p>
+  <div class="field"><label>Email</label><input id="email" type="email" autocomplete="username"></div>
+  <div class="field" style="margin-top:10px"><label>Password</label><input id="password" type="password" autocomplete="current-password"></div>
+  <button class="btn" style="width:100%;margin-top:14px" onclick="login()">Sign in</button>
+  <p id="loginError" style="color:#ff9999;font-size:12px"></p>
+ </div>
 </div>
+
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
 <script>
-// 1) Replace the placeholder values below with your Firebase Web App config.
-// Firebase Console > Project settings > General > Your apps > Web app > SDK setup.
+// YOUR FIREBASE PROJECT CONFIGURATION
 const firebaseConfig = {
-  apiKey: "PASTE_YOUR_API_KEY",
+  apiKey: "AIzaSyBY69YEsGGwNky-ZiSvFCY_FMI60a_Cqdk",
   authDomain: "pss-pickleball-smashout-series.firebaseapp.com",
   projectId: "pss-pickleball-smashout-series",
   storageBucket: "pss-pickleball-smashout-series.firebasestorage.app",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  messagingSenderId: "356365138348",
+  appId: "1:356365138348:web:728b3021f45237a54b6209",
+  measurementId: "G-QB8N3V3FW0"
 };
 
 const DOC_PATH = ["tournaments", "current"];
+
 const DEFAULT_TEAMS = {
-  A: ["Team A1","Team A2","Team A3","Team A4"],
-  B: ["Team B1","Team B2","Team B3","Team B4"]
+ A: ["Team A1","Team A2","Team A3","Team A4"],
+ B: ["Team B1","Team B2","Team B3","Team B4"]
 };
-let app=null, auth=null, db=null, user=null, unsubscribe=null, cloudReady=false;
+
+let app=null, auth=null, db=null, user=null, unsubscribe=null;
 let state = makeDefault();
 
 function makeDefault(){
  const teams=JSON.parse(JSON.stringify(DEFAULT_TEAMS));
  const matches=[];
+
  ["A","B"].forEach(g=>{
-   for(let i=0;i<4;i++) for(let j=i+1;j<4;j++)
-     matches.push({id:g+(i+1)+(j+1),group:g,team1:teams[g][i],team2:teams[g][j],score1:null,score2:null,status:"Upcoming"});
+  for(let i=0;i<4;i++){
+   for(let j=i+1;j<4;j++){
+    matches.push({
+     id:g+(i+1)+(j+1),
+     group:g,
+     team1:teams[g][i],
+     team2:teams[g][j],
+     score1:null,
+     score2:null,
+     status:"Upcoming"
+    });
+   }
+  }
  });
- return {name:"PSS Pickleball Tournament",teams,matches,knockout:[
-  {id:"SF1",name:"Semifinal 1",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
-  {id:"SF2",name:"Semifinal 2",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
-  {id:"THIRD",name:"Third-place match",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
-  {id:"FINAL",name:"Grand Final",team1:null,team2:null,score1:null,score2:null,status:"Pending"}
- ],updatedAt:null};
+
+ return {
+  name:"PSS Pickleball Tournament",
+  teams,
+  matches,
+  knockout:[
+   {id:"SF1",name:"Semifinal 1",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
+   {id:"SF2",name:"Semifinal 2",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
+   {id:"THIRD",name:"Third-place match",team1:null,team2:null,score1:null,score2:null,status:"Pending"},
+   {id:"FINAL",name:"Grand Final",team1:null,team2:null,score1:null,score2:null,status:"Pending"}
+  ],
+  updatedAt:null
+ };
 }
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function completed(m){return Number.isFinite(m.score1)&&Number.isFinite(m.score2);}
-function winner(m){if(!completed(m)||m.score1===m.score2)return null;return m.score1>m.score2?m.team1:m.team2;}
-function loser(m){if(!completed(m)||m.score1===m.score2)return null;return m.score1<m.score2?m.team1:m.team2;}
-function groupMatches(g){return state.matches.filter(m=>m.group===g);}
+
+function esc(s){
+ return String(s??"").replace(/[&<>"']/g,c=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ }[c]));
+}
+
+function completed(m){
+ return Number.isFinite(m.score1)&&Number.isFinite(m.score2);
+}
+
+function winner(m){
+ if(!completed(m)||m.score1===m.score2)return null;
+ return m.score1>m.score2?m.team1:m.team2;
+}
+
+function loser(m){
+ if(!completed(m)||m.score1===m.score2)return null;
+ return m.score1<m.score2?m.team1:m.team2;
+}
+
+function groupMatches(g){
+ return state.matches.filter(m=>m.group===g);
+}
+
 function standings(g){
- const rows=state.teams[g].map(team=>({team,played:0,wins:0,losses:0,for:0,against:0,diff:0,points:0}));
- groupMatches(g).forEach(m=>{if(!completed(m))return;let a=rows.find(x=>x.team===m.team1),b=rows.find(x=>x.team===m.team2);if(!a||!b)return;
- a.played++;b.played++;a.for+=m.score1;a.against+=m.score2;b.for+=m.score2;b.against+=m.score1;
- if(m.score1>m.score2){a.wins++;b.losses++;a.points+=2;b.points-=2}else if(m.score2>m.score1){b.wins++;a.losses++;b.points+=2;a.points-=2}
+ const rows=state.teams[g].map(team=>({
+  team,played:0,wins:0,losses:0,for:0,against:0,diff:0,points:0
+ }));
+
+ groupMatches(g).forEach(m=>{
+  if(!completed(m))return;
+
+  let a=rows.find(x=>x.team===m.team1);
+  let b=rows.find(x=>x.team===m.team2);
+  if(!a||!b)return;
+
+  a.played++;
+  b.played++;
+  a.for+=m.score1;
+  a.against+=m.score2;
+  b.for+=m.score2;
+  b.against+=m.score1;
+
+  if(m.score1>m.score2){
+   a.wins++;
+   b.losses++;
+   a.points+=2;
+   b.points-=2;
+  }else if(m.score2>m.score1){
+   b.wins++;
+   a.losses++;
+   b.points+=2;
+   a.points-=2;
+  }
  });
+
  rows.forEach(r=>r.diff=r.for-r.against);
- return rows.sort((a,b)=>b.wins-a.wins||b.diff-a.diff||b.for-a.for||a.team.localeCompare(b.team));
+
+ return rows.sort((a,b)=>
+  b.wins-a.wins||
+  b.diff-a.diff||
+  b.for-a.for||
+  a.team.localeCompare(b.team)
+ );
 }
+
 function refreshKnockout(){
- const a=standings("A"),b=standings("B"),done=state.matches.every(completed);
+ const a=standings("A");
+ const b=standings("B");
+ const done=state.matches.every(completed);
+
  if(done){
-  state.knockout[0].team1=a[0].team;state.knockout[0].team2=b[1].team;
-  state.knockout[1].team1=b[0].team;state.knockout[1].team2=a[1].team;
+  state.knockout[0].team1=a[0].team;
+  state.knockout[0].team2=b[1].team;
+  state.knockout[1].team1=b[0].team;
+  state.knockout[1].team2=a[1].team;
  }
+
  const [s1,s2,third,final]=state.knockout;
- if(winner(s1)&&winner(s2)){third.team1=loser(s1);third.team2=loser(s2);final.team1=winner(s1);final.team2=winner(s2)}
+
+ if(winner(s1)&&winner(s2)){
+  third.team1=loser(s1);
+  third.team2=loser(s2);
+  final.team1=winner(s1);
+  final.team2=winner(s2);
+ }
 }
+
 function render(){
  refreshKnockout();
- document.getElementById("statDone").textContent=String(state.matches.filter(completed).length+state.knockout.filter(completed).length).padStart(2,"0");
+
+ document.getElementById("statDone").textContent=
+  String(state.matches.filter(completed).length+
+  state.knockout.filter(completed).length).padStart(2,"0");
+
  document.getElementById("statMatches").textContent="16";
+
  const active=document.querySelector(".tab.active")?.dataset.tab||"overview";
  const c=document.getElementById("content");
- if(active==="overview") c.innerHTML=overviewHTML();
- if(active==="fixtures") c.innerHTML=fixturesHTML();
- if(active==="standings") c.innerHTML=standingsHTML();
- if(active==="knockout") c.innerHTML=knockoutHTML();
- if(active==="organizer") c.innerHTML=organizerHTML();
+
+ if(active==="overview")c.innerHTML=overviewHTML();
+ if(active==="fixtures")c.innerHTML=fixturesHTML();
+ if(active==="standings")c.innerHTML=standingsHTML();
+ if(active==="knockout")c.innerHTML=knockoutHTML();
+ if(active==="organizer")c.innerHTML=organizerHTML();
 }
+
 function matchHTML(m){
- const result=completed(m),w=winner(m);
- return `<div class="match"><div class="teams"><div class="teamline"><span class="seed">${m.group||"KO"}</span><span>${esc(m.team1||"TBD")}</span></div><div class="teamline"><span class="seed">VS</span><span>${esc(m.team2||"TBD")}</span></div><div class="match-meta">${result?"COMPLETED":m.status||"UPCOMING"}${w?" · WINNER: "+esc(w):""}</div></div><div class="score">${result?m.score1+" - "+m.score2:"—"}</div>${user?`<button class="btn secondary tiny" onclick="editScore('${m.id}')">Score</button>`:""}</div>`;
+ const result=completed(m);
+ const w=winner(m);
+
+ return `<div class="match">
+  <div class="teams">
+   <div class="teamline"><span class="seed">${m.group||"KO"}</span><span>${esc(m.team1||"TBD")}</span></div>
+   <div class="teamline"><span class="seed">VS</span><span>${esc(m.team2||"TBD")}</span></div>
+   <div class="match-meta">${result?"COMPLETED":m.status||"UPCOMING"}${w?" · WINNER: "+esc(w):""}</div>
+  </div>
+  <div class="score">${result?m.score1+" - "+m.score2:"—"}</div>
+  ${user?`<button class="btn secondary tiny" onclick="editScore('${m.id}')">Score</button>`:""}
+ </div>`;
 }
+
 function overviewHTML(){
  const done=state.matches.filter(completed).length;
- return `<div class="section-head"><h3>TOURNAMENT OVERVIEW</h3><span class="tag">${done}/12 GROUP MATCHES</span></div><div class="grid2"><div class="card"><div class="group-title"><h4>GROUP A</h4><span class="tag">4 TEAMS</span></div>${groupMatches("A").slice(0,3).map(matchHTML).join("")}<button class="btn secondary tiny" onclick="switchTab('fixtures')">All Group A fixtures</button></div><div class="card"><div class="group-title"><h4>GROUP B</h4><span class="tag">4 TEAMS</span></div>${groupMatches("B").slice(0,3).map(matchHTML).join("")}<button class="btn secondary tiny" onclick="switchTab('fixtures')">All Group B fixtures</button></div></div><div class="card"><div class="section-head"><h3>ROAD TO THE TITLE</h3><span class="tag">TOP 2 QUALIFY</span></div><p class="muted" style="font-size:13px">Each team plays the other three teams in its group. The top two from each group advance to the semifinals.</p><div class="grid2"><div><b>SF1</b><p class="muted">Group A #1 vs Group B #2</p></div><div><b>SF2</b><p class="muted">Group B #1 vs Group A #2</p></div></div></div>`;
+
+ return `<div class="section-head">
+  <h3>TOURNAMENT OVERVIEW</h3>
+  <span class="tag">${done}/12 GROUP MATCHES</span>
+ </div>
+ <div class="grid2">
+  <div class="card">
+   <div class="group-title"><h4>GROUP A</h4><span class="tag">4 TEAMS</span></div>
+   ${groupMatches("A").slice(0,3).map(matchHTML).join("")}
+   <button class="btn secondary tiny" onclick="switchTab('fixtures')">All Group A fixtures</button>
+  </div>
+  <div class="card">
+   <div class="group-title"><h4>GROUP B</h4><span class="tag">4 TEAMS</span></div>
+   ${groupMatches("B").slice(0,3).map(matchHTML).join("")}
+   <button class="btn secondary tiny" onclick="switchTab('fixtures')">All Group B fixtures</button>
+  </div>
+ </div>
+ <div class="card">
+  <div class="section-head"><h3>ROAD TO THE TITLE</h3><span class="tag">TOP 2 QUALIFY</span></div>
+  <p class="muted" style="font-size:13px">Each team plays the other three teams in its group. The top two from each group advance to the semifinals.</p>
+  <div class="grid2">
+   <div><b>SF1</b><p class="muted">Group A #1 vs Group B #2</p></div>
+   <div><b>SF2</b><p class="muted">Group B #1 vs Group A #2</p></div>
+  </div>
+ </div>`;
 }
-function fixturesHTML(){return `<div class="section-head"><h3>GROUP STAGE FIXTURES</h3><span class="tag">12 MATCHES</span></div><div class="grid2">${["A","B"].map(g=>`<div class="card"><div class="group-title"><h4>GROUP ${g}</h4><span class="tag">${groupMatches(g).filter(completed).length}/6 DONE</span></div>${groupMatches(g).map(matchHTML).join("")}</div>`).join("")}</div>`;}
-function standingsTable(g){const rows=standings(g);return `<div class="card"><div class="group-title"><h4>GROUP ${g}</h4><span class="tag">TOP 2 QUALIFY</span></div><div class="table-wrap"><table class="standings"><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>L</th><th>PF</th><th>PA</th><th>PD</th><th>Pts</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td class="rank">${i+1}</td><td class="${i<2?'qualify':''}">${esc(r.team)} ${i<2?'✓':''}</td><td>${r.played}</td><td>${r.wins}</td><td>${r.losses}</td><td>${r.for}</td><td>${r.against}</td><td>${r.diff>0?"+":""}${r.diff}</td><td><b>${r.points}</b></td></tr>`).join("")}</tbody></table></div></div>`;}
-function standingsHTML(){return `<div class="section-head"><h3>GROUP STANDINGS</h3><span class="tag">WINS → POINT DIFFERENCE → POINTS SCORED</span></div><div class="grid2">${standingsTable("A")}${standingsTable("B")}</div><p class="muted" style="font-size:11px">Win = +2 points · Loss = −2 points. Tied standings are ordered by point difference, then points scored. Organizer can resolve any remaining tie.</p>`;}
-function knockoutHTML(){refreshKnockout();const groupDone=state.matches.every(completed);return `<div class="section-head"><h3>CHAMPIONSHIP BRACKET</h3><span class="tag">KNOCKOUT</span></div>${!groupDone?`<div class="notice" style="margin-bottom:14px">Semifinal teams will appear automatically after all 12 group-stage matches have scores entered.</div>`:""}<div class="bracket">${state.knockout.map(m=>`<div class="card"><div class="group-title"><h4>${esc(m.name)}</h4><span class="tag">${completed(m)?"COMPLETED":"PENDING"}</span></div>${matchHTML(m)}</div>`).join("")}</div>${winner(state.knockout[3])?`<div class="card" style="text-align:center;padding:28px"><div class="eyebrow">TOURNAMENT CHAMPIONS</div><div style="font:900 42px 'Barlow Condensed';color:var(--green);margin:8px">🏆 ${esc(winner(state.knockout[3]))}</div><div class="muted">Runner-up: ${esc(loser(state.knockout[3]))}</div></div>`:""}`;}
-function organizerHTML(){if(!user)return `<div class="card"><h3>ORGANIZER ACCESS</h3><p class="muted">Sign in to manage teams and enter scores. Public visitors can view the tournament without signing in.</p><button class="btn" onclick="showLogin()">Organizer login</button></div>`;
-return `<div class="section-head"><h3>ORGANIZER CONTROL</h3><span class="tag">SIGNED IN</span></div><div class="notice">Changes are saved to Firestore and synced live to everyone viewing this page.</div><div class="card"><div class="section-head"><h3>TEAM NAMES</h3><button class="btn tiny" onclick="saveTeams()">Save teams</button></div><div class="team-edit">${["A","B"].map(g=>state.teams[g].map((t,i)=>`<div class="field"><label>GROUP ${g} · TEAM ${i+1}</label><input id="team${g}${i}" value="${esc(t)}"></div>`).join("")).join("")}</div></div><div class="card"><div class="section-head"><h3>SCORING</h3><span class="tag">ORGANIZER ONLY</span></div><p class="muted" style="font-size:12px">Open Fixtures or Finals and use the Score button beside a match. Scores can be edited later.</p><p class="muted" style="font-size:12px">Recommended match format: first to 11, win by 2. This site records the scores you enter.</p><button class="btn secondary" onclick="switchTab('fixtures')">Go to fixtures</button></div><div class="card"><button class="btn danger" onclick="resetTournament()">Reset tournament scores</button><p class="muted" style="font-size:11px">Resets all scores and knockout results. Team names are retained.</p></div>`;}
-function switchTab(tab){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));render();window.scrollTo({top:0,behavior:"smooth"});}
-function showLogin(){const m=document.getElementById("loginModal");m.style.display="grid";m.classList.remove("hidden");}
-function hideLogin(){const m=document.getElementById("loginModal");m.style.display="none";m.classList.add("hidden");}
-async function login(){try{await auth.signInWithEmailAndPassword(document.getElementById("email").value.trim(),document.getElementById("password").value);document.getElementById("loginError").textContent="";hideLogin()}catch(e){document.getElementById("loginError").textContent=e.message}}
-async function logout(){await auth.signOut()}
-function editScore(id){if(!user)return alert("Organizer login required.");let m=state.matches.find(x=>x.id===id)||state.knockout.find(x=>x.id===id);if(!m||!m.team1||!m.team2)return alert("This match is not ready yet.");let a=prompt("Score for "+m.team1,m.score1??"");if(a===null)return;let b=prompt("Score for "+m.team2,m.score2??"");if(b===null)return;a=Number(a);b=Number(b);if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a===b)return alert("Enter two different, valid whole-number scores.");m.score1=a;m.score2=b;m.status="Completed";saveState();}
-async function saveTeams(){if(!user)return;const next={A:[],B:[]};for(const g of ["A","B"])for(let i=0;i<4;i++){const v=document.getElementById("team"+g+i).value.trim();if(!v)return alert("Team names cannot be empty.");next[g].push(v)}
-if(new Set([...next.A,...next.B]).size!==8)return alert("Each team must have a unique name.");
-state.teams=next;state=makeFixturesFromTeams(state);saveState();}
-function makeFixturesFromTeams(old){const fresh=makeDefault();fresh.name=old.name;fresh.teams=old.teams;fresh.matches=fresh.matches.map(m=>({...m,team1:fresh.teams[m.group][Number(m.id[1])-1],team2:fresh.teams[m.group][Number(m.id[2])-1]}));return fresh;}
-async function resetTournament(){if(!confirm("Reset all match scores? Team names will remain."))return;const teams=state.teams;state=makeDefault();state.teams=teams;state=makeFixturesFromTeams(state);saveState();}
-async function saveState(){state.updatedAt=new Date().toISOString();render();if(db&&user){try{await db.collection(DOC_PATH[0]).doc(DOC_PATH[1]).set(state)}catch(e){alert("Could not save to Firestore: "+e.message)}}}
-function setConnection(t){document.getElementById("connection").textContent=t}
+
+function fixturesHTML(){
+ return `<div class="section-head">
+  <h3>GROUP STAGE FIXTURES</h3>
+  <span class="tag">12 MATCHES</span>
+ </div>
+ <div class="grid2">
+  ${["A","B"].map(g=>`
+   <div class="card">
+    <div class="group-title">
+     <h4>GROUP ${g}</h4>
+     <span class="tag">${groupMatches(g).filter(completed).length}/6 DONE</span>
+    </div>
+    ${groupMatches(g).map(matchHTML).join("")}
+   </div>
+  `).join("")}
+ </div>`;
+}
+
+function standingsTable(g){
+ const rows=standings(g);
+
+ return `<div class="card">
+  <div class="group-title">
+   <h4>GROUP ${g}</h4>
+   <span class="tag">TOP 2 QUALIFY</span>
+  </div>
+  <div class="table-wrap">
+   <table class="standings">
+    <thead>
+     <tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>L</th><th>PF</th><th>PA</th><th>PD</th><th>Pts</th></tr>
+    </thead>
+    <tbody>
+     ${rows.map((r,i)=>`
+      <tr>
+       <td class="rank">${i+1}</td>
+       <td class="${i<2?'qualify':''}">${esc(r.team)} ${i<2?'✓':''}</td>
+       <td>${r.played}</td>
+       <td>${r.wins}</td>
+       <td>${r.losses}</td>
+       <td>${r.for}</td>
+       <td>${r.against}</td>
+       <td>${r.diff>0?"+":""}${r.diff}</td>
+       <td><b>${r.points}</b></td>
+      </tr>
+     `).join("")}
+    </tbody>
+   </table>
+  </div>
+ </div>`;
+}
+
+function standingsHTML(){
+ return `<div class="section-head">
+  <h3>GROUP STANDINGS</h3>
+  <span class="tag">WINS → POINT DIFFERENCE → POINTS SCORED</span>
+ </div>
+ <div class="grid2">${standingsTable("A")}${standingsTable("B")}</div>
+ <p class="muted" style="font-size:11px">Win = +2 points · Loss = −2 points. Tied standings are ordered by point difference, then points scored. Organizer can resolve any remaining tie.</p>`;
+}
+
+function knockoutHTML(){
+ refreshKnockout();
+ const groupDone=state.matches.every(completed);
+
+ return `<div class="section-head">
+  <h3>CHAMPIONSHIP BRACKET</h3>
+  <span class="tag">KNOCKOUT</span>
+ </div>
+ ${!groupDone?`
+  <div class="notice" style="margin-bottom:14px">Semifinal teams will appear automatically after all 12 group-stage matches have scores entered.</div>
+ `:""}
+ <div class="bracket">
+  ${state.knockout.map(m=>`
+   <div class="card">
+    <div class="group-title">
+     <h4>${esc(m.name)}</h4>
+     <span class="tag">${completed(m)?"COMPLETED":"PENDING"}</span>
+    </div>
+    ${matchHTML(m)}
+   </div>
+  `).join("")}
+ </div>
+ ${winner(state.knockout[3])?`
+  <div class="card" style="text-align:center;padding:28px">
+   <div class="eyebrow">TOURNAMENT CHAMPIONS</div>
+   <div style="font:900 42px 'Barlow Condensed';color:var(--green);margin:8px">🏆 ${esc(winner(state.knockout[3]))}</div>
+   <div class="muted">Runner-up: ${esc(loser(state.knockout[3]))}</div>
+  </div>
+ `:""}`;
+}
+
+function organizerHTML(){
+ if(!user){
+  return `<div class="card">
+   <h3>ORGANIZER ACCESS</h3>
+   <p class="muted">Sign in to manage teams and enter scores. Public visitors can view the tournament without signing in.</p>
+   <button class="btn" onclick="showLogin()">Organizer login</button>
+  </div>`;
+ }
+
+ return `<div class="section-head">
+  <h3>ORGANIZER CONTROL</h3>
+  <span class="tag">SIGNED IN</span>
+ </div>
+ <div class="notice">Changes are saved to Firestore and synced live to everyone viewing this page.</div>
+ <div class="card">
+  <div class="section-head">
+   <h3>TEAM NAMES</h3>
+   <button class="btn tiny" onclick="saveTeams()">Save teams</button>
+  </div>
+  <div class="team-edit">
+   ${["A","B"].map(g=>state.teams[g].map((t,i)=>`
+    <div class="field">
+     <label>GROUP ${g} · TEAM ${i+1}</label>
+     <input id="team${g}${i}" value="${esc(t)}">
+    </div>
+   `).join("")).join("")}
+  </div>
+ </div>
+ <div class="card">
+  <div class="section-head">
+   <h3>SCORING</h3>
+   <span class="tag">ORGANIZER ONLY</span>
+  </div>
+  <p class="muted" style="font-size:12px">Open Fixtures or Finals and use the Score button beside a match. Scores can be edited later.</p>
+  <p class="muted" style="font-size:12px">Recommended match format: first to 11, win by 2. This site records the scores you enter.</p>
+  <button class="btn secondary" onclick="switchTab('fixtures')">Go to fixtures</button>
+ </div>
+ <div class="card">
+  <button class="btn danger" onclick="resetTournament()">Reset tournament scores</button>
+  <p class="muted" style="font-size:11px">Resets all scores and knockout results. Team names are retained.</p>
+ </div>`;
+}
+
+function switchTab(tab){
+ document.querySelectorAll(".tab").forEach(b=>
+  b.classList.toggle("active",b.dataset.tab===tab)
+ );
+ render();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function showLogin(){
+ const m=document.getElementById("loginModal");
+ m.style.display="grid";
+ m.classList.remove("hidden");
+}
+
+function hideLogin(){
+ const m=document.getElementById("loginModal");
+ m.style.display="none";
+ m.classList.add("hidden");
+}
+
+async function login(){
+ const errorBox=document.getElementById("loginError");
+
+ if(!auth){
+  errorBox.textContent="Firebase is not connected. Please check the Firebase configuration.";
+  return;
+ }
+
+ try{
+  await auth.signInWithEmailAndPassword(
+   document.getElementById("email").value.trim(),
+   document.getElementById("password").value
+  );
+  errorBox.textContent="";
+  hideLogin();
+ }catch(e){
+  errorBox.textContent=e.message;
+ }
+}
+
+async function logout(){
+ if(!auth)return;
+ await auth.signOut();
+}
+
+function editScore(id){
+ if(!user)return alert("Organizer login required.");
+
+ let m=state.matches.find(x=>x.id===id)||
+       state.knockout.find(x=>x.id===id);
+
+ if(!m||!m.team1||!m.team2)
+  return alert("This match is not ready yet.");
+
+ let a=prompt("Score for "+m.team1,m.score1??"");
+ if(a===null)return;
+
+ let b=prompt("Score for "+m.team2,m.score2??"");
+ if(b===null)return;
+
+ a=Number(a);
+ b=Number(b);
+
+ if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a===b)
+  return alert("Enter two different, valid whole-number scores.");
+
+ m.score1=a;
+ m.score2=b;
+ m.status="Completed";
+
+ saveState();
+}
+
+async function saveTeams(){
+ if(!user)return;
+
+ const next={A:[],B:[]};
+
+ for(const g of ["A","B"]){
+  for(let i=0;i<4;i++){
+   const v=document.getElementById("team"+g+i).value.trim();
+   if(!v)return alert("Team names cannot be empty.");
+   next[g].push(v);
+  }
+ }
+
+ if(new Set([...next.A,...next.B]).size!==8)
+  return alert("Each team must have a unique name.");
+
+ state.teams=next;
+ state=makeFixturesFromTeams(state);
+ await saveState();
+}
+
+function makeFixturesFromTeams(old){
+ const fresh=makeDefault();
+ fresh.name=old.name;
+ fresh.teams=old.teams;
+
+ fresh.matches=fresh.matches.map(m=>({
+  ...m,
+  team1:fresh.teams[m.group][Number(m.id[1])-1],
+  team2:fresh.teams[m.group][Number(m.id[2])-1]
+ }));
+
+ return fresh;
+}
+
+async function resetTournament(){
+ if(!confirm("Reset all match scores? Team names will remain."))return;
+
+ const teams=state.teams;
+ state=makeDefault();
+ state.teams=teams;
+ state=makeFixturesFromTeams(state);
+
+ await saveState();
+}
+
+async function saveState(){
+ state.updatedAt=new Date().toISOString();
+ render();
+
+ if(db&&user){
+  try{
+   await db.collection(DOC_PATH[0]).doc(DOC_PATH[1]).set(state);
+  }catch(e){
+   alert("Could not save to Firestore: "+e.message);
+  }
+ }
+}
+
+function setConnection(t){
+ document.getElementById("connection").textContent=t;
+}
+
 function startFirebase(){
  try{
-  if(firebaseConfig.apiKey.startsWith("PASTE_")||firebaseConfig.messagingSenderId.startsWith("PASTE_")||firebaseConfig.appId.startsWith("PASTE_")){setConnection("CONFIG NEEDED");render();return}
-  app=firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore();
-  auth.onAuthStateChanged(u=>{user=u;document.getElementById("loginBtn").classList.toggle("hidden",!!u);document.getElementById("logoutBtn").classList.toggle("hidden",!u);if(unsubscribe)unsubscribe();unsubscribe=db.collection(DOC_PATH[0]).doc(DOC_PATH[1]).onSnapshot(s=>{if(s.exists)state=s.data();else if(user)db.collection(DOC_PATH[0]).doc(DOC_PATH[1]).set(state);setConnection("LIVE SYNC");render()},e=>{setConnection("DATABASE ERROR");console.error(e)});render()});
- }catch(e){console.error(e);setConnection("FIREBASE ERROR")}
+  if(!firebaseConfig.apiKey||
+     firebaseConfig.apiKey.startsWith("PASTE_")||
+     firebaseConfig.messagingSenderId.startsWith("PASTE_")||
+     firebaseConfig.appId.startsWith("PASTE_")){
+   setConnection("CONFIG NEEDED");
+   render();
+   return;
+  }
+
+  app=firebase.initializeApp(firebaseConfig);
+  auth=firebase.auth();
+  db=firebase.firestore();
+
+  auth.onAuthStateChanged(u=>{
+   user=u;
+
+   document.getElementById("loginBtn").classList.toggle("hidden",!!u);
+   document.getElementById("logoutBtn").classList.toggle("hidden",!u);
+
+   if(unsubscribe){
+    unsubscribe();
+    unsubscribe=null;
+   }
+
+   unsubscribe=db.collection(DOC_PATH[0])
+    .doc(DOC_PATH[1])
+    .onSnapshot(s=>{
+     if(s.exists){
+      state=s.data();
+     }else if(user){
+      db.collection(DOC_PATH[0]).doc(DOC_PATH[1]).set(state);
+     }
+
+     setConnection("LIVE SYNC");
+     render();
+
+    },e=>{
+     setConnection("DATABASE ERROR");
+     console.error("Firestore error:",e);
+    });
+
+   render();
+  });
+
+ }catch(e){
+  console.error("Firebase error:",e);
+  setConnection("FIREBASE ERROR");
+ }
 }
-startFirebase();render();
+
+startFirebase();
+render();
 </script>
 </body>
 </html>
